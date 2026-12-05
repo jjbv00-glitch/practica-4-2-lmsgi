@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movimientos de repuestos | Technical Workshop Manager</title>
+  <meta name="description" content="Diseño previsto para registrar entradas, salidas y reservas de repuestos.">
+  <meta name="author" content="Joan Josep Beltrán Vercher">
+  <meta property="og:title" content="Movimientos de repuestos | Technical Workshop Manager">
+  <meta property="og:description" content="Diseño previsto para registrar entradas, salidas y reservas de repuestos.">
+  <meta property="og:type" content="website">
+</head>
+<body>
+  <a href="#contenido">Saltar al contenido</a>
+  <header>
+    <p>
+<a href="index.html">
+<strong>Technical Workshop Manager</strong>
+</a>
+</p>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li>
+<a href="index.html">Inicio</a>
+</li>
+        <li>
+<a href="catalogo.html">Catálogo</a>
+</li>
+        <li>
+<a href="ubicaciones.html">Ubicaciones</a>
+</li>
+        <li>
+<a href="movimientos.html" aria-current="page">Movimientos (información) (página actual)</a>
+</li>
+        <li>
+<a href="documentacion.html">Documentación</a>
+</li>
+        <li>
+<a href="ayuda.html">Ayuda</a>
+</li>
+        <li><a href="formulario.html">Alta de usuario</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    
+    <h1>Movimientos de repuestos</h1>
+<p>En esta versión se define el registro. Todavía no hay formulario ni almacenamiento de movimientos.</p>
+<section>
+<h2>Qué queremos registrar</h2>
+<p>Entradas, salidas, reservas, liberaciones de reserva y ajustes justificados. Cada movimiento tendrá identificador, repuesto, tipo, cantidad, unidad, fecha, usuario, motivo, stock anterior y posterior y referencia de compra cuando corresponda.</p>
+</section>
+<section>
+<h2>Cómo afecta al stock</h2>
+<ul>
+<li>Una entrada aumenta el actual.</li>
+<li>Una reserva aumenta el reservado y reduce el disponible; el actual no cambia.</li>
+<li>Una salida de material reservado reduce el actual y la reserva utilizada.</li>
+<li>Una liberación de reserva reduce el reservado y aumenta el disponible.</li>
+</ul>
+<p>No se permitirá reservar o retirar más de lo disponible. Los permisos se definirán antes de implementar la gestión real; queda por confirmar quién podrá modificar existencias.</p>
+</section>
+  </main>
+  <footer>
+    <p>Joan Josep Beltrán Vercher · Lenguajes de Marcas · Práctica 4.1 · Quincena 05</p>
+    <p>
+<a href="ayuda.html#autoria">Autoría y fuentes</a>
+</p>
+  </footer>
+</body>
+</html>

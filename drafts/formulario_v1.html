@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alta de usuario | Technical Workshop Manager</title>
+</head>
+<body>
+  <a href="#contenido">Saltar al contenido</a>
+  <header>
+    <p><a href="../index.html"><strong>Technical Workshop Manager</strong></a></p>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../catalogo.html">Catálogo</a></li>
+        <li><a href="../ubicaciones.html">Ubicaciones</a></li>
+        <li><a href="../movimientos.html">Movimientos (información)</a></li>
+        <li><a href="../documentacion.html">Documentación</a></li>
+        <li><a href="../ayuda.html">Ayuda</a></li>
+        <li><a href="../formulario.html" aria-current="page">Alta de usuario</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <h1>Alta de usuario del taller</h1>
+    <p>Los campos marcados con * son obligatorios. Usa datos de ejemplo.</p>
+    <form id="alta-usuario" method="get" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Datos personales</legend>
+        <p>
+          <label for="nombre">Nombre y apellidos *</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </p>
+        <p>
+          <label for="correo">Correo electrónico *</label>
+          <input type="email" id="correo" name="correo" required aria-describedby="ayuda-correo">
+          <span id="ayuda-correo">Ejemplo: usuario@example.com.</span>
+        </p>
+        <p>
+          <label for="telefono">Teléfono *</label>
+          <input type="tel" id="telefono" name="telefono" required
+                 pattern="\+34 [0-9]{3} [0-9]{3} [0-9]{3}" aria-describedby="ayuda-telefono">
+          <span id="ayuda-telefono">Formato: +34 666 777 888.</span>
+        </p>
+        <p>
+          <label for="nacimiento">Fecha de nacimiento *</label>
+          <input type="date" id="nacimiento" name="nacimiento" required
+                 max="2008-11-20" aria-describedby="ayuda-nacimiento">
+          <span id="ayuda-nacimiento">Debes ser mayor de 18 años.</span>
+        </p>
+        <p>
+          <label for="contrasena">Contraseña *</label>
+          <input type="password" id="contrasena" name="contrasena" required
+                 minlength="8" autocomplete="new-password" aria-describedby="ayuda-contrasena">
+          <span id="ayuda-contrasena">Mínimo 8 caracteres.</span>
+        </p>
+      </fieldset>
+      <p>
+        <button type="submit">Comprobar alta</button>
+        <button type="reset">Limpiar</button>
+      </p>
+    </form>
+    <p id="resultado" role="status"></p>
+  </main>
+  <script>
+    const formulario = document.getElementById('alta-usuario');
+    const resultado = document.getElementById('resultado');
+
+    // El navegador comprueba las reglas HTML antes de llegar a este evento.
+    formulario.addEventListener('submit', function (evento) {
+      evento.preventDefault();
+      resultado.textContent = 'Los datos son válidos. Esta prueba no guarda el alta.';
+    });
+    formulario.addEventListener('input', function () {
+      resultado.textContent = '';
+    });
+    formulario.addEventListener('reset', function () {
+      resultado.textContent = '';
+    });
+  </script>
+</body>
+</html>

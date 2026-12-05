@@ -1,0 +1,62 @@
+- group "Datos personales":
+  - text: Datos personales
+  - paragraph:
+    - text: Nombre y apellidos *
+    - textbox "Nombre y apellidos *"
+  - paragraph:
+    - text: Correo electrónico *
+    - textbox "Correo electrónico *"
+    - text: "Ejemplo: usuario@example.com."
+  - paragraph:
+    - text: Teléfono *
+    - textbox "Teléfono *"
+    - text: "Formato: +34 666 777 888."
+  - paragraph:
+    - text: Fecha de nacimiento *
+    - textbox "Fecha de nacimiento *"
+    - text: Debes ser mayor de 18 años.
+  - paragraph:
+    - text: Contraseña *
+    - textbox "Contraseña *"
+    - text: Mínimo 8 caracteres.
+- group "Datos del taller":
+  - text: Datos del taller
+  - paragraph:
+    - text: Número de empleado
+    - spinbutton "Número de empleado"
+    - text: Introduce un número entero mayor que cero.
+  - paragraph:
+    - text: Web del taller
+    - textbox "Web del taller"
+    - text: "Ejemplo: https://example.com."
+  - paragraph:
+    - text: Departamento
+    - combobox "Departamento":
+      - option "Selecciona una opción" [selected]
+      - option "Mantenimiento"
+      - option "Almacén"
+      - option "Producción"
+  - group "Turno":
+    - text: Turno
+    - radio "Mañana"
+    - text: Mañana
+    - radio "Tarde"
+    - text: Tarde
+  - group "Áreas de trabajo":
+    - text: Áreas de trabajo
+    - checkbox "Electricidad"
+    - text: Electricidad
+    - checkbox "Neumática"
+    - text: Neumática
+    - checkbox "Mecánica"
+    - text: Mecánica
+  - paragraph:
+    - text: Observaciones
+    - textbox "Observaciones"
+  - paragraph:
+    - text: Documento de alta (PDF)
+    - button "Documento de alta (PDF)"
+    - text: Opcional. Selecciona un archivo PDF de prueba.
+- paragraph:
+  - button "Comprobar alta"
+  - button "Limpiar"

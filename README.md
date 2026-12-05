@@ -7,7 +7,7 @@ Web estática (sin servidor) de la asignatura **Lenguajes de Marcas y Sistemas d
 
 ## Enlace a la web publicada (GitHub Pages)
 
-> ⚠️ **PENDIENTE DE SUSTITUIR:** cambiar `USUARIO` por mi usuario de GitHub y `NOMBRE-REPO` por el nombre real del repositorio. Después, borrar este aviso.
+[https://jjbv00-glitch.github.io/practica-4-2-lmsgi/](https://jjbv00-glitch.github.io/practica-4-2-lmsgi/)
 
 [https://USUARIO.github.io/NOMBRE-REPO/](https://USUARIO.github.io/NOMBRE-REPO/)
 
